@@ -1,0 +1,13 @@
+[package]
+name = "lol"
+edition = "2024"
+autobins = false
+
+[[bin]]
+name = "part1"
+path = "part1.rs"
+
+[[bin]]
+name = "part2"
+path = "part2.rs"
+
